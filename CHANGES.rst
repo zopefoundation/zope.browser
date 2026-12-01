@@ -2,7 +2,7 @@
  Changelog
 ===========
 
-4.1 (unreleased)
+4.1 (2026-12-01)
 ================
 
 - Add support for Python 3.15.

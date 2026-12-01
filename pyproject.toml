@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zope.browser"
-version = "4.1.dev0"
+version = "4.1"
 description = "Shared Zope Toolkit browser components"
 license = "ZPL-2.1"
 classifiers = [
